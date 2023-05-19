@@ -6,6 +6,8 @@ Entonces, se nos pide hacer lo siguiente:
 4. Buscar dulces por nombre
 5. Listar todos los dulces
 Se nos menciona como nota que debemos tener en cuenta que:
+
 -Los datos son estáticos. Debemos guardar y gestionar los datos en listas o arreglos.
+
 -Se debe hacer una interfaz.
 
