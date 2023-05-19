@@ -4,11 +4,7 @@ nombre: una cadena de texto que representa el nombre del dulce.
 
 categoria: una cadena de texto que indica la categoría del dulce.
 
-cantidad: un valor entero corto que representa la cantidad disponible del dulce.
 
-precio: un valor entero corto que indica el precio del dulce.
-
-codigo: una cadena de texto que representa el código del dulce.
 
 **ADEMÁS, SE LE HIZO QUE PROPORCIONARA LOS SIGUIENTES MÉTODOS CLASE PROPORCIONA LOS SIGUIENTES MÉTODOS**:
 
