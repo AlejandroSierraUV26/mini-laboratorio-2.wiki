@@ -11,8 +11,6 @@ Se obtiene el contenido de los campos de texto y la categoría seleccionada: Se 
 
 ![Else-if 1](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/ce9aefdc-f441-4893-8236-76ade469588f)
 
-**PARA EL IF**
-
 *Si el origen del evento es el botón botonesPanelPrincipal[0], se ejecuta el siguiente bloque:*
 
 Se oculta el panel principal (panelPrincipal).
@@ -20,8 +18,6 @@ Se oculta el panel principal (panelPrincipal).
 Se muestra el panel de inserción (panelInsertar).
 
 Se agrega el panel de inserción al contenedor.
-
-**PARA ELSE-IF**
 
 *Si el origen del evento es el botón botonEnviarInsertar, se ejecuta el siguiente bloque:*
 
@@ -41,9 +37,9 @@ Se oculta el panel de inserción y se muestra el panel principal.
 
 Se agrega el panel principal al contenedor.
 
-![Else-if 2](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/ebe32e17-0c6f-45d6-a205-d8c79bdd0bd5)
+-----------------------------------------------------------------------------------------------------------------------------------------------
 
-**ELSE-IF == botonesPanePrincipal[1]**
+![Else-if 2](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/ebe32e17-0c6f-45d6-a205-d8c79bdd0bd5)
 
 *Si el origen del evento es el botón botonesPanelPrincipal[1], se ejecuta el siguiente bloque:*
 
@@ -52,8 +48,6 @@ Se oculta el panel principal (panelPrincipal).
 Se muestra el panel de actualización (panelActualizar).
 
 Se agrega el panel de actualización al contenedor.
-
-**ELSE-IF == botonEnviarActualizar**
 
 *Si el origen del evento es el botón botonEnviarActualizar, se ejecuta el siguiente bloque:*
 
@@ -66,6 +60,8 @@ De lo contrario, se establece el texto del campo etiquetaActualizarDatos con el 
 Se oculta el panel de actualización y se muestra el panel de actualización de datos (panelActualizarDatos).
 
 Se agrega el panel de actualización de datos al contenedor.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
 
 ![Else-if 3](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/ef4c1c3d-af38-4bf5-aa6c-9b7a5e09e10c)
 
@@ -89,10 +85,9 @@ Se oculta el panel de actualización de datos y se muestra el panel principal.
 
 Se agrega el panel principal al contenedor.
 
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
 ![Else-if 4](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/be1fb155-e52b-455d-bbb3-c738d6bf71ea)
-
-
-En este fragmento de código se manejan dos eventos adicionales.
 
 *Si el origen del evento es el botón botonesPanelPrincipal[2], se ejecuta el siguiente bloque:*
 
@@ -125,6 +120,8 @@ Se agrega el panel principal al contenedor.
 Se oculta el panel principal y se muestra el panel de búsqueda.
 
 Se agrega el panel de búsqueda al contenedor.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
 
 ![Else-if 5](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/0f6bc5b1-8c06-4b06-8876-4d7659c769b3)
 
