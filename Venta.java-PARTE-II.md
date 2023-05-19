@@ -161,4 +161,4 @@ Se oculta el panel de listado y se muestra el panel principal.
 
 Se agrega el panel principal al contenedor.
 
-FIN DEL CODIGO
+**FIN DEL CODIGO**
