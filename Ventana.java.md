@@ -12,6 +12,9 @@ Se le hace un constructor a la ventana, se define su tamaño (500x500), también
 
 **Apartir de aqui se documentará "private void iniciarComponentes()"**
 
+![principal](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/5ef12613-d323-426e-a806-2865756deddd)
+En este código, se están configurando y agregando componentes al panel principal de la interfaz gráfica. A continuación, se explica cada parte:
+
 Creación del panel principal: Se crea un nuevo objeto JPanel llamado "panelPrincipal" y se agrega al contenedor principal de la interfaz gráfica.
 ![Creacion](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/a1072c22-3439-4846-aec2-7f26f59e6a76)
 
@@ -44,6 +47,42 @@ Creación y configuración del panel de inserción, panel de etiquetas y de las 
 Creación y configuración de las barras de desplazamiento y la configuración de JComboBox: Se crean tres objetos JScrollPane para cada JTextArea, permitiendo la barra de desplazamiento horizontal pero no la vertical. Luego se establecen los bordes de cada JScrollPane con un borde personalizado. Se crea un nuevo objeto JComboBox llamado "categorias" con las opciones proporcionadas en un arreglo llamado "opciones". Se establece el borde y la fuente del JComboBox, y se agrega un ActionListener para manejar los eventos de selección.
 ![Barras y JCombo](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/45c6c95d-a906-45b5-b046-746b6d1f1e78)
 
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
 se realiza un bucle para crear etiquetas y agregarlas al panel "panelInsertarEtiquetas" en función del valor de la variable "i". Se configuran propiedades como el texto, la fuente y la alineación horizontal de las etiquetas.
 ![Bucle1](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/5369abe3-31c7-46d1-953f-b28c9799ed4a)
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
+![JUMMM](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/d4b926f8-f3bb-48fe-91e0-8d600c3540e4)
+En este fragmento de código se crean y configuran componentes adicionales para la interfaz gráfica. A continuación se describe cada parte:
+
+Creación y configuración de un botón: Se crea un nuevo objeto JButton llamado "botonEnviarInsertar" con el texto "Enviar". Además, se agrega un ActionListener para manejar los eventos de acción del botón.
+![Enviar](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/3cd755e7-7834-4522-834e-a9a5cbe11f61)
+
+Se agregan los componentes al panel "panelInsertar": Se agrega el panel "panelInsertarEtiquetas" en la región central del panel "panelInsertar" utilizando el BorderLayout. Luego, se agrega el botón "botonEnviarInsertar" en la región sur del panel "panelInsertar".
+![agregación2](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/4861cfd2-8715-4c88-95d4-3471ba0d0b01)
+
+Creación y configuración de paneles adicionales: Se crean tres nuevos objetos JPanel llamados "panelActualizar", "panelActualizarDatos" y "panelActualizarOpciones" con distintos diseños de GridLayout. Luego, se establece el color de fondo de cada panel como "#FFF3F9".
+![agregación3](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/d5204ceb-bf48-4c39-8ed5-e7e1c2dd6021)
+
+Creación y configuración de una etiqueta: Se crea un nuevo objeto JLabel llamado "etiquetaActualizar" con el texto "Ingrese el codigo". Además, se establece la fuente de la etiqueta como "Arial" y tamaño 40 en negrita, y se configura la alineación horizontal al centro.
+![etiqueta](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/8d50e6ee-ed18-423f-8ae3-45283fe905f1)
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
+![Jmm](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/06279100-05f1-44ad-a080-b0718446df00)
+En este fragmento de código se crean y configuran componentes adicionales para la interfaz gráfica. A continuación se describe cada parte:
+
+Creación y configuración de un área de texto: Se crea un nuevo objeto JTextArea llamado "areaTextoActualizar". Se establece un borde personalizado utilizando el método "createLineBorder" de la clase BorderFactory. Además, se establece la fuente de texto como "Arial" y tamaño 50 en negrita. Se agrega un KeyListener para controlar la longitud máxima de texto permitida (6 caracteres).
+![area](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/c20be940-7c68-4a0b-8527-61d3178edbfc)
+
+Creación y configuración de un botón: Se crea un nuevo objeto JButton llamado "botonEnviarActualizar" con el texto "Enviar". Se agrega un ActionListener para manejar los eventos de acción del botón. Se establece un borde personalizado utilizando el método "createLineBorder" de la clase BorderFactory. Además, se establece la fuente del botón como "Arial" y tamaño 30 en negrita.
+![boton](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/a3c7e38c-7931-4e6d-8789-999cff2cfc33)
+
+Agregación de componentes al panel "panelActualizar": Se agrega la etiqueta "etiquetaActualizar", el área de texto "areaTextoActualizar" y el botón "botonEnviarActualizar" al panel "panelActualizar".
+![add](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/9144f2c2-12ea-4eb0-9241-bab89582ecaa)
+
+Creación y configuración de una etiqueta: Se crea un nuevo objeto JLabel llamado "etiquetaActualizarDatos" con el texto "CODIGO". Además, se establece la fuente de la etiqueta como "Arial" y tamaño 40 en negrita, y se configura la alineación horizontal al centro.
+![u](https://github.com/AlejandroSierraUV26/mini-laboratorio-2/assets/105499615/860cfb36-e3a1-43c0-b5de-8e3ffa2dda81)
+
 
